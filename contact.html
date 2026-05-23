@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Jory Barayan</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">JB</div>
+
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<section class="contact">
+  <div class="contact-wrapper">
+
+    <div class="contact-form-box">
+      <h1>Contact Me</h1>
+
+      <form id="contactForm" onsubmit="validateForm(event)">
+        <label for="name">Name</label>
+        <input id="name" type="text">
+
+        <label for="email">Email</label>
+        <input id="email" type="text">
+
+        <label for="subject">Subject</label>
+        <input id="subject" type="text">
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5"></textarea>
+
+        <label for="captcha" id="captcha-question">Captcha</label>
+        <input id="captcha" type="text">
+
+        <div id="form-message" class="form-popup"></div>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+    <div class="contact-image-box">
+      <img src="im2.PNG" alt="Contact illustration">
+      <p>
+        Feel free to reach out for internships, collaboration, or academic opportunities.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+  <footer>
+    <p>© 2026 Jory Barayan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

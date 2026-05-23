@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz | Jory Barayan</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">JB</div>
+
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="quiz-page">
+    <div class="quiz-container">
+      <h1>Math Quiz</h1>
+      <p class="quiz-subtitle">Answer 10 random math questions</p>
+
+      <div id="quiz-box" class="quiz-box">
+        <p id="question-counter" class="question-counter"></p>
+        <h2 id="question" class="quiz-question"></h2>
+
+        <input type="number" id="answer" class="quiz-input" placeholder="Enter your answer">
+
+        <div class="quiz-buttons">
+          <button class="btn hero-btn" onclick="submitAnswer()">Submit Answer</button>
+        </div>
+
+        <p id="quiz-feedback" class="quiz-feedback"></p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Jory Barayan</p>
+  </footer>
+
+  <script src="quiz.js"></script>
+</body>
+</html>

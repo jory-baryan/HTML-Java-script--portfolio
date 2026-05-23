@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery | Jory Barayan</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">JB</div>
+
+    <nav>
+      <ul class="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="gallery">
+    <h1>Gallery</h1>
+
+    <div class="gallery-grid">
+
+      <figure>
+        <h2>Fashion Store Website - HTML</h2>
+        <img src="1.png" alt="Fashion store website project" onclick="openImage(this)">
+        <figcaption>
+          Designed a modern, responsive clothing store website showcasing collections,
+          sizes, and product details for an engaging shopping experience.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <h2>TV & Series App - Framer</h2>
+        <img src="2.png" alt="TV series app project" onclick="openImage(this)">
+        <figcaption>
+          Created an interactive platform to browse TV series details, seasons, and ratings,
+          enhancing the viewing discovery process.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <h2>DigiEnergy Project</h2>
+        <img src="4.png" alt="DigiEnergy mobile project" onclick="openImage(this)">
+        <figcaption>
+          Developed a smart energy usage concept focused on monitoring electricity consumption,
+          displaying charts, and helping users understand their usage patterns.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <h2>SaveWave - Finance Hackathon</h2>
+        <img src="3.png" alt="SaveWave finance app project" onclick="openImage(this)">
+        <figcaption>
+          Designed a financial savings app interface featuring smart recommendations,
+          expense tracking, and user-friendly dashboard screens.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <h2>Data Science Club</h2>
+        <img src="5.png" alt="Data Science Club activity" onclick="openImage(this)">
+        <figcaption>
+          Participated in data science club activities and university initiatives that
+          enhanced my teamwork, communication, and technical engagement.
+        </figcaption>
+      </figure>
+
+      <figure>
+        <h2>Google Developer Group</h2>
+        <img src="6.png" alt="Google Developer Group activity" onclick="openImage(this)">
+        <figcaption>
+          Contributed to student community events and technical activities through the
+          Google Developer Group at King Abdulaziz University.
+        </figcaption>
+      </figure>
+
+    </div>
+  </section>
+
+  <div id="imageModal" class="image-modal" onclick="closeModal()">
+    <span class="close-modal">&times;</span>
+    <img id="modalImg" class="modal-content" alt="Full size preview">
+  </div>
+
+  <footer>
+    <p>© 2026 Jory Barayan</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
